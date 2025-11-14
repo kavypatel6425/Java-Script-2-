@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction of JavaScript</title>
+</head>
+<body>
+    <h1>Introduction of JavaScript</h1>
+    <p><b>1.</b> JavaScript is Event Based Programming Language. </p>
+    <p><b>2.</b> It can Manipluate (Modify => Dynamic In Nature) HTML & CSS</p>
+    <p><b>3.</b> JavaScript is Forgiving Language</p>
+
+    <p>Differt engines have diffrent "codenames". For example:</p>
+    <ul>
+        <li>V8 - in Chrome, Opera and Edge.</li>
+        <li>Spidermonkey - in Firefox.</li>
+        <li>There are other codenames like "chakra" for IE, "JavaScriptCore","Nitro" and "SqurirrelFish" for Safari, etc.</li>
+
+    </ul>
+
+    <h2 id="heading"></h2>
+    <button onclick="addText()">Click kro</button>
+
+    <script>
+        // alert("Namste Bharat")
+        // alert("Thise Page is Restricted")
+        // confirm("Are you 18 Above?")
+        // prompt("Write your Name.")
+
+        // Variables => to Store Some data
+        // => A container
+
+        let res = prompt("Write your Name.")
+        console.log(res);
+         
+
+        let heading = document.getElementById("heading")
+        function addText() {
+            heading.innerHTML = res;
+            heading.style.color ="red" ;
+        }
+
+    </script>
+</body>
+
+</html>

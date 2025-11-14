@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable</title>
+</head>
+
+<body>
+    <h1>Variable In JavaScript</h1>
+
+    <h2>1.What is Variable ?</h2>
+    <p>=>Variabls is like container it store valus and data</p>
+    <p>=>Three types of variabls in JavaScript</p>
+    <p><b>1.</b>var</p>
+    <p><b>2.</b>let</p>
+    <p><b>3.</b>const</p>
+
+    <h2>2. Purpose of Variables</h2>
+    <p>(1).To store data temporarily in memory.</p>
+    <p>(2).To reuse values multiple times without retyping.</p>
+    <p>(3).To manipulate data using operations.</p>
+    <p>(4).To make code readable and dynamic.</p>
+
+    <h2>Types Of Variable</h2>
+
+    <h3>1.var</h3>
+    <p>var => It was used Before ES6</p>
+    <mark>(Note : -Don't use This Variables NOW)</mark>
+    <p>1.ntroduced in ES5.</p>
+    <p>2.Function-scoped</p>
+    <p>3.Can be re-declared and updated.</p>
+    <p>4.Hoisted to the top of the function scope but initialized as undefined.</p>
+
+
+    <script>
+        // 1. var
+
+        // var name = "kavy";     // Initialization
+        // console.log(name);
+        // var name = "het";      // Re-declaration allowed
+        // console.log(name);
+        // name = "sakshi";       // Re-assign allowed
+    </script>
+
+    <h3>2.let</h3>
+    <p>1.Introduced in ES6.</p>
+    <p>2.Block-scoped</p>
+    <p>Can be updated but not re-declared in the same scope.</p>
+    <p>Hoisted, but not initialized (accessing before declaration causes ReferenceError).</p>
+
+
+    <script>
+        //2. let
+
+        // let a = 10;           // Initialization
+        // console.log(a);
+        // let a = 10;           // Re-declaration not allowed
+        // console.log(a);
+        // a = 20;               // Re-assign allowed
+    </script>
+
+
+    <h3>3.const</h3>
+    <p>1.Introduced in ES6.</p>
+    <p>2.Block-scoped</p>
+    <p>3.Must be initialized at declaration.</p>
+    <p>4.Cannot be re-declared or updated.</p>
+
+
+    <script>
+        // 3. const
+
+        // const b = 10;            // Initialization
+        // console.log(b);
+        // const b = 20;            // Re-declaration not allowed
+        // console.log(b);
+        // b = 30;                  // Re-assign allowed
+        // console.log(b);
+    </script>
+
+
+
+    <h2>3.Difference between var , let & const</h2>
+
+    <table border="2">
+        <tr>
+            <th>Variable name</th>
+            <th>Scope</th>
+            <th>Hoisting</th>
+            <th>Reassignable</th>
+            <th>Re-declarable</th>
+        </tr>
+        <tr>
+            <th>var</th>
+            <td>Function</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <th>Let</th>
+            <td>Block</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>No</td>
+        </tr>
+        <tr>
+            <th>Const</th>
+            <td>Block</td>
+            <td>Yes</td>
+            <td>No</td>
+            <td>No</td>
+        </tr>
+    </table>
+    <mark>*Note: let and const are hoisted but not initialized.</mark>
+
+</body>
+
+</html>
